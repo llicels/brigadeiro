@@ -1,8 +1,9 @@
 (() => {
     const sharePage = 'https://ramus.dev/share';
+    const configuredInvite = 'rshr_S5y_xoSWP6vqCoKskcFrQdCnDhHW1q0_U-Sd_p81DdI';
     const button = document.getElementById('start-demo');
     const status = document.getElementById('demo-status');
-    const invite = new URLSearchParams(window.location.hash.slice(1)).get('ramus');
+    const invite = new URLSearchParams(window.location.hash.slice(1)).get('ramus') || configuredInvite;
 
     if (!invite || !/^rshr_[A-Za-z0-9_-]+$/.test(invite)) return;
 
