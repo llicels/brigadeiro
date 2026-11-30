@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+    <meta name="referrer" content="no-referrer">
+    <title>Demonstração do Brigadeiro</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Eczar:wght@800&family=Varta:wght@600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../styles.css?v=2">
+    <link rel="stylesheet" href="demo.css">
+    <link rel="icon" href="../favicon.ico">
+    <script defer src="demo.js"></script>
+</head>
+<body>
+    <div class="demo-shell">
+        <header>
+            <nav class="navbar" aria-label="Navegação principal">
+                <a href="../">Brigadeiro</a>
+                <a href="../#sobre">Sobre nós</a>
+                <a href="../#documentacao">Documentação</a>
+            </nav>
+            <div class="nav-line"></div>
+        </header>
+        <main class="demo-main">
+            <h1 class="title">Brigadeiro</h1>
+            <p class="body-text">Experimente o protótipo do assistente que organiza os ingredientes da sua cozinha e sugere receitas com o que você já tem em casa.</p>
+
+            <section class="document-card demo-card" aria-labelledby="prototype-title">
+                <div class="document-info">
+                    <h2 id="prototype-title">Demonstração do MVP</h2>
+                    <div class="document-actions">
+                        <button class="document-link" id="start-demo" type="button" aria-describedby="session-notice demo-status" disabled>Experimentar protótipo</button>
+                        <a class="document-link document-link-outline" href="https://github.com/llicels/brigadeiro/releases/download/mvp-0.1.0/brigadeiro-0.1.0.apk">Baixar APK para Android</a>
+                    </div>
+                    <p class="demo-notice" id="session-notice">O Android virtual abre em outra aba, sem instalação ou conta. A sessão dura até 30 minutos, conforme a franquia, e termina após 10 minutos sem interação. Você pode encerrá-la no Ramus e iniciar outra enquanto o convite estiver válido. Câmera e microfone podem ter limitações. Você também pode baixar o APK para Android ou assistir ao vídeo abaixo.</p>
+                    <p class="demo-status" id="demo-status" role="status">Abra o link de avaliação enviado pela equipe para ativar a demonstração interativa.</p>
+                </div>
+            </section>
+
+            <section class="demo-video" aria-labelledby="video-title">
+                <h2 id="video-title">Vídeo de demonstração</h2>
+                <p class="body-text">Veja como o Brigadeiro lê uma nota fiscal e permite revisar os ingredientes antes de adicioná-los à cozinha.</p>
+                <video controls playsinline preload="metadata" aria-labelledby="video-title">
+                    <source src="brigadeiro-demonstracao.mp4" type="video/mp4">
+                    <a href="brigadeiro-demonstracao.mp4">Abrir vídeo de demonstração</a>
+                </video>
+            </section>
+
+            <section class="demo-screens" aria-labelledby="screens-title">
+                <h2 id="screens-title">Telas do aplicativo</h2>
+                <div class="demo-gallery">
+                    <figure><img src="home.png" alt="Tela inicial do Brigadeiro com atalhos e sugestões de receitas" loading="lazy"><figcaption>Início</figcaption></figure>
+                    <figure><img src="cozinha.png" alt="Tela Minha Cozinha com os ingredientes cadastrados" loading="lazy"><figcaption>Minha Cozinha</figcaption></figure>
+                </div>
+            </section>
+        </main>
+    </div>
+    <footer class="site-footer">
+        <p>Trabalho desenvolvido por alunas do curso de Sistemas de Informação - EACH USP.</p>
+    </footer>
+</body>
+</html>
